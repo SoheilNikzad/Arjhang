@@ -2,7 +2,7 @@
 set -u
 export PATH="$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin"
 export GH_PROMPT_DISABLED=1
-root="$HOME/worldcraft"
+root="$HOME/arjhang"
 exec 9>"$root/sync.lock"
 flock -n 9 || exit 0
 bad=0
